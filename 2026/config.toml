@@ -1,0 +1,14 @@
+[general]
+pipeline_url = "http://ci.papercode.net:8080/teams/main/pipelines/aoc2026"
+year = 2026
+days = 12
+timeout = 30
+
+[participants.mattcl]
+username = "mattcl"
+repo = "https://github.com/mattcl/aoc2026"
+location = "mattcl"
+language = "rust"
+input_cmd = "ci/scripts/input_path.sh"
+entrypoint = "mattcl-aoc run"
+is_solver = true
