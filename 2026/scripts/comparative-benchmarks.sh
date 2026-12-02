@@ -16,10 +16,10 @@ mv aoc /usr/local/bin/mattcl-aoc
 cd ../
 
 # unpack and install the lanjian solution
-# cd lanjian-bin
-# tar -xvf lanjian-aoc-*-x86_64-unknown-linux-*.tar.gz
-# mv aoc /usr/local/bin/lanjian-aoc
-# cd ../
+cd lanjian-bin
+tar -xvf lanjian-aoc-*-x86_64-unknown-linux-*.tar.gz
+mv aoc /usr/local/bin/lanjian-aoc
+cd ../
 
 # unpack and install the kcen solution
 # cd kcen-bin

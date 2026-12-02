@@ -12,7 +12,7 @@ inputs:
   - name: aoc-inputs-write
   - name: mattcl-bin
   # - name: mattcl-py
-  # - name: lanjian-bin
+  - name: lanjian-bin
   # - name: kcen-bin
 
 outputs:

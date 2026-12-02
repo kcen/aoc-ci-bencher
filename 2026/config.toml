@@ -12,3 +12,11 @@ language = "rust"
 input_cmd = "ci/scripts/input_path.sh"
 entrypoint = "mattcl-aoc run"
 is_solver = true
+
+[participants.lanjian]
+username = "lanjian"
+repo = "https://github.com/lanjian/aoc-2026"
+location = "lanjian"
+language = "rust"
+input_cmd = "ci/scripts/input_path.sh"
+entrypoint = "lanjian-aoc run"
